@@ -17,13 +17,13 @@ Verifiable academic and technical accomplishments:
 * Google Cloud — Introduction to Generative AI  
   *Completion Badge — Earned on July 12, 2026*
 * UNICEF — Community Engagement Certificate  
-  *Academic Credential — Earned on July 12, 2026*[span_2](start_span)[span_2](end_span)
+  *Academic Credential — Earned on July 12, 2026*
 
 * UNICEF — Advocacy Course Certificate (Introduction)  
-  *Academic Credential — Earned on July 12, 2026*[span_3](start_span)[span_3](end_span)
+  *Academic Credential — Earned on July 12, 2026*
 
 * UNICEF — C4D Course Certificate (Communication for Development)  
-  *Academic Credential — Earned on July 11, 2026*[span_4](start_span)[span_4](end_span)
+  *Academic Credential — Earned on July 11, 2026*
 ---
 
 ## 🛠️ Skills & Tech Stack
