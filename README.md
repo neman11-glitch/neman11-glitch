@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I'm nerwan11-glitch!
 
-<!--
-**neman11-glitch/neman11-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my profile! I am a student focused on self-improvement, tech, and building a strong academic foundation. I prefer focused, quiet work behind my laptop to get things done effectively.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Goals & Plans
+- 🌍 Study Abroad: Aiming to pursue higher education internationally.
+- 🎯 IELTS: Target band score is 7.0 (currently in intense preparation mode).
+- 💻 Computer Science & Tech: Exploring foundational fields and building solid practical projects.
+
+---
+
+## 🎓 Certificates & Achievements
+Verifiable academic and technical accomplishments:
+
+* Google Cloud — Introduction to Generative AI  
+  *Completion Badge — Earned on July 12, 2026*
+
+---
+
+## 🛠️ Skills & Tech Stack
+- AI & Prompt Engineering: Working with LLMs, foundational generative AI concepts.
+- Languages: English (Intermediate / Upper-Intermediate).
+- Core Tools: Markdown, Git/GitHub, Windows Environment.
+
+---
+
+## 📊 GitHub Activity
+*My contribution graph below tracks my daily progress and work ethic!*
