@@ -49,7 +49,7 @@
   <img src="assets/motion/langscope.svg" width="100%" alt="LangScope. Check your English, no sign-up.">
 </a>
 
-**[LangScope](https://lang-exchange-website.vercel.app/)** is a free English self-check covering grammar, vocabulary, reading and listening. It has a 12-question express test, a 24-question full test, daily practice and a vocabulary trainer. The CEFR level it shows is approximate.
+**[LangScope](https://lang-exchange-website.vercel.app/)** is a free English self-check covering grammar, vocabulary, reading and listening. It has a 12-question express test, a 24-question full test, daily practice and a vocabulary trainer.
 
 Its companion **[Telegram bot](https://t.me/engp2p_practicebot)** adds an AI conversation tutor, daily tasks and progress tracking.
 
