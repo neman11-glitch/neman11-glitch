@@ -23,7 +23,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/motion/now-dark.svg">
-    <img src="assets/motion/now-light.svg" width="640" alt="Now: building LangScope, writing Telegram bots, preparing for IELTS, studying computer science and generative AI.">
+    <img src="assets/motion/now-light.svg" width="640" alt="Now: building LangScope, writing Telegram bots, studying computer science and generative AI.">
   </picture>
 </p>
 
@@ -78,40 +78,12 @@ Fetches fresh headlines from Habr to look at media trends.
   </picture>
 </h2>
 
-<sub><b>LANGUAGES</b></sub>
-
-<p>
-  <img src="assets/motion/tile-python.svg" width="104" alt="Python">
-  <img src="assets/motion/tile-javascript.svg" width="104" alt="JavaScript">
-  <img src="assets/motion/tile-html5.svg" width="104" alt="HTML5">
-  <img src="assets/motion/tile-css3.svg" width="104" alt="CSS3">
-  <img src="assets/motion/tile-sql.svg" width="104" alt="SQL">
-</p>
-
-<sub><b>DATA</b></sub>
-
-<p>
-  <img src="assets/motion/tile-postgresql.svg" width="104" alt="PostgreSQL">
-  <img src="assets/motion/tile-supabase.svg" width="104" alt="Supabase">
-  <img src="assets/motion/tile-sqlite.svg" width="104" alt="SQLite">
-</p>
-
-<sub><b>BOTS &amp; AI</b></sub>
-
-<p>
-  <img src="assets/motion/tile-aiogram.svg" width="104" alt="aiogram">
-  <img src="assets/motion/tile-groq.svg" width="104" alt="Groq LLM API">
-</p>
-
-<sub><b>TOOLING &amp; DELIVERY</b></sub>
-
-<p>
-  <img src="assets/motion/tile-git.svg" width="104" alt="Git">
-  <img src="assets/motion/tile-github.svg" width="104" alt="GitHub">
-  <img src="assets/motion/tile-github-actions.svg" width="104" alt="GitHub Actions">
-  <img src="assets/motion/tile-vercel.svg" width="104" alt="Vercel">
-  <img src="assets/motion/tile-markdown.svg" width="104" alt="Markdown">
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/stack-dark.svg">
+  <img src="assets/motion/stack-light.svg" width="100%" alt="Languages: Python, JavaScript, HTML5, CSS3, SQL. Data: PostgreSQL, Supabase, SQLite. Bots and AI: aiogram, Groq LLM API. Tooling and delivery: Git, GitHub, GitHub Actions, Vercel, Markdown. Beside them, a line-art brain.">
+</picture>
 
 Also: AI and prompt engineering (LLMs, generative AI foundations) · English, intermediate to upper-intermediate · Windows.
 
@@ -127,27 +99,9 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
   </picture>
 </h2>
 
-**IELTS** — target band 7.0, in intensive preparation.
-
-**Study abroad** — aiming to pursue higher education internationally.
-
 **Computer science** — foundations, through solid practical projects.
 
 **Generative AI** — working with LLMs and prompt engineering.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
-  <img src="assets/motion/divider-light.svg" width="100%" alt="">
-</picture>
-
-<sub><b>CERTIFICATES &amp; ACHIEVEMENTS</b></sub>
-
-| Credential | Issued by | Date |
-| :--- | :--- | :--- |
-| Introduction to Generative AI · completion badge | Google Cloud | 12 Jul 2026 |
-| Community Engagement Certificate | UNICEF | 12 Jul 2026 |
-| Advocacy Course Certificate (Introduction) | UNICEF | 12 Jul 2026 |
-| C4D Course Certificate (Communication for Development) | UNICEF | 11 Jul 2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
