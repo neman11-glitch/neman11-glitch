@@ -99,6 +99,11 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
   </picture>
 </h2>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/explore-dark.svg">
+  <img src="assets/motion/explore-light.svg" width="100%" alt="Animation: flying over a wireframe landscape. Exploring computer science and generative AI.">
+</picture>
+
 **Computer science** — foundations, through solid practical projects.
 
 **Generative AI** — working with LLMs and prompt engineering.
