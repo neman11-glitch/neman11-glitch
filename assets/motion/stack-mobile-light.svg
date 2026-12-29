@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="1092" viewBox="0 0 600 1092" role="img" aria-label="Technologies: languages: python, javascript, html5, css3, sql; data: postgresql, supabase, sqlite; bots and ai: aiogram, groq; tooling and delivery: git, github, github-actions, vercel, markdown. Drawn beside them, a brain."><style>
-  .t{transform-box:fill-box;transform-origin:50% 50%;animation:t 12s ease-in-out infinite both}
-  @keyframes t{0%{opacity:0;transform:translateY(14px) scale(.9)}12%,78%{opacity:1;transform:none}90%,100%{opacity:0;transform:translateY(-10px) scale(.96)}}
+  .t{transform-box:fill-box;transform-origin:50% 50%;animation:t .9s cubic-bezier(.2,.6,.2,1) both}
+  @keyframes t{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
   .e{stroke-dasharray:90 380;animation:e 4s linear infinite}@keyframes e{from{stroke-dashoffset:470}to{stroke-dashoffset:0}}
   .dr{stroke-dasharray:100;animation:dr 3s .2s cubic-bezier(.3,.6,.2,1) both}@keyframes dr{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
   .folds{animation:folds 3s 1.4s ease both}@keyframes folds{from{opacity:0}to{opacity:1}}
