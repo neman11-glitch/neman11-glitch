@@ -1,6 +1,11 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/motion/banner-mobile.svg">
-  <img src="assets/motion/banner.svg" width="100%" alt="A black Ferrari F40 on a white background. Less noise. More substance.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/edge-top-dark.svg">
+  <img src="assets/motion/edge-top-light.svg" width="100%" alt="">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/motion/hero-mobile.svg">
+  <img src="assets/motion/hero.svg" width="100%" alt="A black Ferrari F40 on a white background. Less noise. More substance.">
 </picture>
 
 <p align="center">
@@ -25,10 +30,13 @@
 <br>
 
 <p align="center">
-  <img src="assets/gif/night-city.gif" width="100%" alt="Black-and-white animation: a city at night in rain and fog, swept by a searchlight.">
+  <img src="assets/motion/city.svg" width="100%" alt="Black-and-white animation: a city at night in rain and fog, swept by a searchlight.">
 </p>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
+  <img src="assets/motion/divider-light.svg" width="100%" alt="">
+</picture>
 
 <h2>
   <picture>
@@ -58,7 +66,10 @@ Takes an article by URL with newspaper3k and passes its text to an analysis modu
 **[Headline Parser](https://github.com/neman11-glitch/media-news-paper)** · `Python`<br>
 Fetches fresh headlines from Habr to look at media trends.
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
+  <img src="assets/motion/divider-light.svg" width="100%" alt="">
+</picture>
 
 <h2>
   <picture>
@@ -104,7 +115,10 @@ Fetches fresh headlines from Habr to look at media trends.
 
 Also: AI and prompt engineering (LLMs, generative AI foundations) · English, intermediate to upper-intermediate · Windows.
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
+  <img src="assets/motion/divider-light.svg" width="100%" alt="">
+</picture>
 
 <h2>
   <picture>
@@ -121,7 +135,10 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
 
 **Generative AI** — working with LLMs and prompt engineering.
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
+  <img src="assets/motion/divider-light.svg" width="100%" alt="">
+</picture>
 
 <sub><b>CERTIFICATES &amp; ACHIEVEMENTS</b></sub>
 
@@ -132,7 +149,10 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
 | Advocacy Course Certificate (Introduction) | UNICEF | 12 Jul 2026 |
 | C4D Course Certificate (Communication for Development) | UNICEF | 11 Jul 2026 |
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
+  <img src="assets/motion/divider-light.svg" width="100%" alt="">
+</picture>
 
 <h2>
   <picture>
@@ -146,7 +166,10 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
   <img src="assets/motion/stats-light.svg" width="100%" alt="GitHub activity, 28 December 2025 to 29 December 2026: 279 contributions, 26 active days, 111 in the best week, with a chart by month and by week. Private repositories included.">
 </picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/divider-dark.svg">
+  <img src="assets/motion/divider-light.svg" width="100%" alt="">
+</picture>
 
 <h2>
   <picture>
@@ -161,6 +184,9 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
   <a href="https://t.me/engp2p_practicebot"><img src="assets/motion/btn-telegram-bot.svg" width="208" alt="LangScope Telegram bot"></a>
 </p>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/edge-bottom-dark.svg">
+  <img src="assets/motion/edge-bottom-light.svg" width="100%" alt="">
+</picture>
 
 <p align="center"><sub>Photo: Sebastian Pichard · Footage: Ricky Esquivel · both from Pexels</sub></p>
