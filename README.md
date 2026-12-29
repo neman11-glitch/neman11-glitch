@@ -1,18 +1,25 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner/f40-banner-mobile.jpg">
-  <img src="assets/banner/f40-banner.jpg" width="100%" alt="A black Ferrari F40 on a white background. Less noise. More substance.">
+  <source media="(max-width: 600px)" srcset="assets/motion/banner-mobile.svg">
+  <img src="assets/motion/banner.svg" width="100%" alt="A black Ferrari F40 on a white background. Less noise. More substance.">
 </picture>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/intro/intro-dark.png">
-    <img src="assets/intro/intro-light.png" width="640" alt="Dii. Student. Quiet work, finished things.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/intro-dark.svg">
+    <img src="assets/motion/intro-light.svg" width="640" alt="Dii. Student. Quiet work, finished things.">
   </picture>
 </p>
 
 <p align="center">
   I build an English self-check web app, Telegram bots and small Python tools,<br>
   and study computer science foundations and generative AI.
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/now-dark.svg">
+    <img src="assets/motion/now-light.svg" width="640" alt="Now: building LangScope, writing Telegram bots, preparing for IELTS, studying computer science and generative AI.">
+  </picture>
 </p>
 
 <br>
@@ -25,13 +32,13 @@
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/projects-dark.png">
-    <img src="assets/headings/projects-light.png" width="600" alt="Selected Projects">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/h-projects-dark.svg">
+    <img src="assets/motion/h-projects-light.svg" width="600" alt="Selected Projects">
   </picture>
 </h2>
 
 <a href="https://lang-exchange-website.vercel.app/">
-  <img src="assets/projects/langscope.png" width="100%" alt="LangScope. Check your English, no sign-up.">
+  <img src="assets/motion/langscope.svg" width="100%" alt="LangScope. Check your English, no sign-up.">
 </a>
 
 **[LangScope](https://lang-exchange-website.vercel.app/)** is a free English self-check covering grammar, vocabulary, reading and listening. It has a 12-question express test, a 24-question full test, daily practice and a vocabulary trainer. The CEFR level it shows is approximate.
@@ -55,44 +62,44 @@ Fetches fresh headlines from Habr to look at media trends.
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/stack-dark.png">
-    <img src="assets/headings/stack-light.png" width="600" alt="Technologies and Skills">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/h-stack-dark.svg">
+    <img src="assets/motion/h-stack-light.svg" width="600" alt="Technologies and Skills">
   </picture>
 </h2>
 
 <sub><b>LANGUAGES</b></sub>
 
 <p>
-  <img src="assets/icons/python.png" width="104" alt="Python">
-  <img src="assets/icons/javascript.png" width="104" alt="JavaScript">
-  <img src="assets/icons/html5.png" width="104" alt="HTML5">
-  <img src="assets/icons/css3.png" width="104" alt="CSS3">
-  <img src="assets/icons/sql.png" width="104" alt="SQL">
+  <img src="assets/motion/tile-python.svg" width="104" alt="Python">
+  <img src="assets/motion/tile-javascript.svg" width="104" alt="JavaScript">
+  <img src="assets/motion/tile-html5.svg" width="104" alt="HTML5">
+  <img src="assets/motion/tile-css3.svg" width="104" alt="CSS3">
+  <img src="assets/motion/tile-sql.svg" width="104" alt="SQL">
 </p>
 
 <sub><b>DATA</b></sub>
 
 <p>
-  <img src="assets/icons/postgresql.png" width="104" alt="PostgreSQL">
-  <img src="assets/icons/supabase.png" width="104" alt="Supabase">
-  <img src="assets/icons/sqlite.png" width="104" alt="SQLite">
+  <img src="assets/motion/tile-postgresql.svg" width="104" alt="PostgreSQL">
+  <img src="assets/motion/tile-supabase.svg" width="104" alt="Supabase">
+  <img src="assets/motion/tile-sqlite.svg" width="104" alt="SQLite">
 </p>
 
 <sub><b>BOTS &amp; AI</b></sub>
 
 <p>
-  <img src="assets/icons/aiogram.png" width="104" alt="aiogram">
-  <img src="assets/icons/groq.png" width="104" alt="Groq LLM API">
+  <img src="assets/motion/tile-aiogram.svg" width="104" alt="aiogram">
+  <img src="assets/motion/tile-groq.svg" width="104" alt="Groq LLM API">
 </p>
 
 <sub><b>TOOLING &amp; DELIVERY</b></sub>
 
 <p>
-  <img src="assets/icons/git.png" width="104" alt="Git">
-  <img src="assets/icons/github.png" width="104" alt="GitHub">
-  <img src="assets/icons/github-actions.png" width="104" alt="GitHub Actions">
-  <img src="assets/icons/vercel.png" width="104" alt="Vercel">
-  <img src="assets/icons/markdown.png" width="104" alt="Markdown">
+  <img src="assets/motion/tile-git.svg" width="104" alt="Git">
+  <img src="assets/motion/tile-github.svg" width="104" alt="GitHub">
+  <img src="assets/motion/tile-github-actions.svg" width="104" alt="GitHub Actions">
+  <img src="assets/motion/tile-vercel.svg" width="104" alt="Vercel">
+  <img src="assets/motion/tile-markdown.svg" width="104" alt="Markdown">
 </p>
 
 Also: AI and prompt engineering (LLMs, generative AI foundations) · English, intermediate to upper-intermediate · Windows.
@@ -101,8 +108,8 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/exploring-dark.png">
-    <img src="assets/headings/exploring-light.png" width="600" alt="Currently Exploring">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/h-exploring-dark.svg">
+    <img src="assets/motion/h-exploring-light.svg" width="600" alt="Currently Exploring">
   </picture>
 </h2>
 
@@ -129,29 +136,29 @@ Also: AI and prompt engineering (LLMs, generative AI foundations) · English, in
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/statistics-dark.png">
-    <img src="assets/headings/statistics-light.png" width="600" alt="GitHub Statistics">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/h-statistics-dark.svg">
+    <img src="assets/motion/h-statistics-light.svg" width="600" alt="GitHub Statistics">
   </picture>
 </h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats/skyline-dark.png">
-  <img src="assets/stats/skyline-light.png" width="100%" alt="Contribution skyline, 28 December 2025 to 29 December 2026: 268 contributions, 26 active days, 111 in the best week, private repositories included.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/stats-dark.svg">
+  <img src="assets/motion/stats-light.svg" width="100%" alt="GitHub activity, 28 December 2025 to 29 December 2026: 279 contributions, 26 active days, 111 in the best week, with a chart by month and by week. Private repositories included.">
 </picture>
 
 <br>
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/headings/contact-dark.png">
-    <img src="assets/headings/contact-light.png" width="600" alt="Get in Touch">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/motion/h-contact-dark.svg">
+    <img src="assets/motion/h-contact-light.svg" width="600" alt="Get in Touch">
   </picture>
 </h2>
 
 <p>
-  <a href="https://github.com/neman11-glitch"><img src="assets/contact/github.png" width="208" alt="GitHub: neman11-glitch"></a>
-  <a href="https://lang-exchange-website.vercel.app/"><img src="assets/contact/langscope.png" width="208" alt="LangScope website"></a>
-  <a href="https://t.me/engp2p_practicebot"><img src="assets/contact/telegram-bot.png" width="208" alt="LangScope Telegram bot"></a>
+  <a href="https://github.com/neman11-glitch"><img src="assets/motion/btn-github.svg" width="208" alt="GitHub: neman11-glitch"></a>
+  <a href="https://lang-exchange-website.vercel.app/"><img src="assets/motion/btn-langscope.svg" width="208" alt="LangScope website"></a>
+  <a href="https://t.me/engp2p_practicebot"><img src="assets/motion/btn-telegram-bot.svg" width="208" alt="LangScope Telegram bot"></a>
 </p>
 
 <br>
